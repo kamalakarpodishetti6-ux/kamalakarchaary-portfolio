@@ -394,7 +394,27 @@
       .stepper, .matrix, .proj-header, .creative-grid, .contact-cards { grid-template-columns: 1fr; }
       .kpi-row { grid-template-columns: repeat(3, 1fr); }
     }
-  </style>/* Profile photo correction */
+  </style>//* Profile photo correction */
+.avatar-box {
+    position: relative !important;
+    width: 100% !important;
+    height: 390px !important;
+    overflow: hidden !important;
+    border-radius: 20px !important;
+}
+
+.avatar-box img {
+    display: block !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+    object-position: center 20% !important;
+    margin: 0 !important;
+}* Profile photo correction */
 .avatar-box {
     position: relative !important;
     width: 100% !important;
