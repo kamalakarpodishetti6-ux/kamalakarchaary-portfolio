@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kamalakarchary P — Digital Marketing Practitioner with 17+ years of overall professional experience including 13+ years in Telecom, 3.9 years exp in Business Development, and 2025 Digital Marketing training & internships.">
+  <title>Kamalakarchary P | Digital Marketing Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #eef2f6;
+      --sidebar-bg: #111827;
+      --surface: #ffffff;
+      --surface-muted: #f8fafc;
+      --ink: #0f172a;
+      --muted: #475569;
+      --brand: #059669;
+      --brand-dark: #047857;
+      --brand-soft: #d1fae5;
+      --amber: #d97706;
+      --border: #e2e8f0;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    h1, h2, h3, h4, .display { font-family: 'Outfit', sans-serif; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Two-Column App Shell */
+    .shell {
+      max-width: 1360px;
+      margin: 24px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Fixed Left Profile Rail */
+    .rail {
+      position: sticky;
+      top: 24px;
+      background: var(--sidebar-bg);
+      color: #f8fafc;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.16);
+    }
+    .avatar-box {
+      position: relative;
+      width: 100%;
+      height: clamp(300px, 34vw, 390px);
+      border-radius: 18px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      background: #1f2937;
+      isolation: isolate;
+    }
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+    .avatar-box::after {
+      content: "";
+      position: absolute;
+      inset: 45% 0 0;
+      background: linear-gradient(transparent, rgba(17, 24, 39, 0.24));
+      pointer-events: none;
+    }
+    .status-pill {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(17, 24, 39, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #6ee7b7;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #10b981; }
+    .rail h1 { font-size: 1.48rem; font-weight: 800; line-height: 1.2; margin-bottom: 4px; }
+    .rail .subtitle { font-size: 0.86rem; color: #9ca3af; margin-bottom: 18px; }
+
+    .rail-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 12px 10px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .rail-stats b { display: block; font-size: 1.05rem; color: #ffffff; font-family: 'Outfit', sans-serif; }
+    .rail-stats span { font-size: 0.68rem; color: #9ca3af; line-height: 1.2; display: block; margin-top: 2px; }
+
+    .rail-info { display: grid; gap: 10px; margin-bottom: 20px; font-size: 0.83rem; }
+    .rail-row {
+      background: rgba(255, 255, 255, 0.04);
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .rail-row small { display: block; color: #9ca3af; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .rail-row span { color: #f1f5f9; font-weight: 600; word-break: break-word; }
+
+    .rail-cta {
+      display: block;
+      text-align: center;
+      background: var(--brand);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 12px 16px;
+      border-radius: 12px;
+      transition: background 0.2s;
+    }
+    .rail-cta:hover { background: var(--brand-dark); }
+
+    /* Right Workspace */
+    .workspace { display: flex; flex-direction: column; gap: 20px; }
+
+    /* Tab Navigation Bar */
+    .tab-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .tab-btn {
+      flex: 1;
+      min-width: 140px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 11px 16px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .tab-btn:hover { background: var(--surface-muted); color: var(--ink); }
+    .tab-btn.active {
+      background: var(--ink);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+    }
+
+    /* Tab Panels */
+    .panel { display: none; flex-direction: column; gap: 20px; }
+    .panel.active { display: flex; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.03);
+    }
+    .eyebrow {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-dark);
+      margin-bottom: 6px;
+    }
+    .card h2 { font-size: 1.65rem; font-weight: 800; line-height: 1.2; margin-bottom: 12px; }
+    .card p.lead { color: var(--muted); font-size: 0.96rem; margin-bottom: 18px; }
+
+    .skill-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-pills span {
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+    }
+
+    /* Timeline Horizontal Stepper */
+    .stepper {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .step {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      position: relative;
+    }
+    .step-badge {
+      display: inline-block;
+      background: var(--ink);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .step h3 { font-size: 1.04rem; margin-bottom: 4px; }
+    .step strong { display: block; font-size: 0.82rem; color: var(--brand-dark); margin-bottom: 8px; }
+    .step p { font-size: 0.86rem; color: var(--muted); }
+
+    /* Expertise Matrix */
+    .matrix { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .matrix-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      background: #ffffff;
+    }
+    .matrix-item h3 { font-size: 1rem; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+    .matrix-item h3 span {
+      background: var(--brand-soft); color: var(--brand-dark);
+      font-size: 0.75rem; padding: 2px 8px; border-radius: 6px;
+    }
+    .matrix-item p { font-size: 0.87rem; color: var(--muted); }
+
+    /* Project Showcase Cards */
+    .proj-header {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+    .proj-thumb {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #0f172a;
+    }
+    .proj-thumb img { width: 100%; height: 180px; object-fit: cover; }
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .proj-info h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .proj-info p { font-size: 0.9rem; color: var(--muted); margin-bottom: 12px; }
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 8px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+    .kpi-row b { display: block; font-size: 0.95rem; color: var(--ink); }
+    .kpi-row span { font-size: 0.7rem; color: var(--muted); }
+    .bullets { padding-left: 18px; font-size: 0.87rem; color: var(--muted); margin-bottom: 8px; }
+    .bullets li { margin-bottom: 4px; }
+    .note { font-size: 0.78rem; color: #64748b; }
+
+    /* Interactive Screenshot Grid */
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .shot-grid figure {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface-muted);
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .shot-grid figure:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(15,23,42,0.08); }
+    .shot-grid img { width: 100%; height: 125px; object-fit: cover; }
+    .shot-grid figcaption { padding: 7px 10px; font-size: 0.75rem; font-weight: 600; color: var(--muted); }
+
+    /* Creative Grid */
+    .creative-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .creative-grid figure {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff;
+      cursor: pointer;
+    }
+    .creative-grid img { width: 100%; height: 175px; object-fit: cover; }
+    .creative-grid figcaption { padding: 12px 14px; font-weight: 700; font-size: 0.88rem; }
+
+    /* Certificate Card */
+    .cert-box {
+      background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .cert-box p { color: #d1fae5; font-size: 0.92rem; max-width: 580px; margin-top: 6px; }
+    .cert-meta { display: flex; gap: 14px; margin-top: 14px; flex-wrap: wrap; }
+    .cert-meta div {
+      background: rgba(255,255,255,0.1);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.78rem;
+    }
+    .cert-meta b { display: block; font-size: 0.95rem; color: #fff; }
+    .cert-stamp {
+      background: #ffffff;
+      color: #064e3b;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 1.5rem;
+      padding: 20px 26px;
+      border-radius: 16px;
+      text-align: center;
+      line-height: 1.1;
+    }
+    .cert-stamp small { display: block; font-size: 0.78rem; letter-spacing: 0.14em; margin-top: 4px; }
+
+    /* Contact Boxes */
+    .contact-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .c-box {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .c-box small { display: block; font-size: 0.74rem; font-weight: 800; color: var(--brand-dark); text-transform: uppercase; margin-bottom: 6px; }
+    .c-box b { font-size: 0.96rem; word-break: break-word; }
+
+    /* Lightbox Modal */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.88);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: 960px;
+      width: 100%;
+      background: #111827;
+      border-radius: 16px;
+      padding: 16px;
+      color: #fff;
+      text-align: center;
+    }
+    .lightbox-inner img { max-height: 75vh; margin: 0 auto 10px; border-radius: 10px; }
+    .lightbox-close {
+      background: #ef4444;
+      color: #fff;
+      border: none;
+      padding: 7px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    @media (max-width: 960px) {
+      .shell { grid-template-columns: 1fr; }
+      .rail { position: static; }
+      .avatar-box { height: min(390px, 82vw); }
+      .stepper, .matrix, .proj-header, .creative-grid, .contact-cards { grid-template-columns: 1fr; }
+      .kpi-row { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="shell">
+    <!-- FIXED LEFT PROFILE SIDEBAR -->
+    <aside class="rail">
+      <div class="avatar-box">
+        <img src="profile.png" alt="Kamalakarchary P professional portrait" width="600" height="750" fetchpriority="high">
+        <div class="status-pill"><span class="dot"></span> Open to Digital Marketing Roles</div>
+      </div>
+
+      <h1>Kamalakarchary P</h1>
+      <p class="subtitle">Digital Marketing Practitioner • IIM SKILLS Certified (2025)</p>
+
+      <div class="rail-stats">
+        <div><b>17+</b><span>Overall Exp.</span></div>
+        <div><b>3.9 yrs</b><span>BD Exp.</span></div>
+        <div><b>2025</b><span>DM Cert.</span></div>
+      </div>
+
+      <div class="rail-info">
+        <div class="rail-row">
+          <small>Email</small>
+          <span><a href="mailto:kamalakarpodishetti6@gmail.com">kamalakarpodishetti6@gmail.com</a></span>
+        </div>
+        <div class="rail-row">
+          <small>Phone</small>
+          <span><a href="tel:+918555069223">+918555069223</a></span>
+        </div>
+        <div class="rail-row">
+          <small>Location</small>
+          <span>Secunderabad / Hyderabad, Telangana, India</span>
+        </div>
+      </div>
+
+      <a class="rail-cta" href="mailto:kamalakarpodishetti6@gmail.com">Send Email →</a>
+    </aside>
+
+    <!-- RIGHT TABBED DASHBOARD -->
+    <main class="workspace">
+      <nav class="tab-bar" role="tablist">
+        <button class="tab-btn active" data-tab="overview">01. Overview &amp; Skills</button>
+        <button class="tab-btn" data-tab="projects">02. Projects &amp; Ads Evidence</button>
+        <button class="tab-btn" data-tab="creative">03. Creative &amp; Certification</button>
+        <button class="tab-btn" data-tab="contact">04. Contact &amp; Hire</button>
+      </nav>
+
+      <!-- TAB 1: OVERVIEW & SKILLS -->
+      <div class="panel active" id="tab-overview">
+        <section class="card">
+          <div class="eyebrow">EXECUTIVE SUMMARY</div>
+          <h2>Transforming brands through disciplined digital execution.</h2>
+          <p class="lead">
+            I’m <strong>Kamalakarchary P</strong>, a Digital Marketing practitioner trained by IIM SKILLS (2025) bringing <strong>17+ years</strong> of overall professional discipline—including 13+ years in Telecom and <strong>3.9 years exp</strong> as a Business Development Associate at Citrina Software Solutions Pvt. Ltd.—now focused on SEO, Meta Ads, Google Ads, social media, and campaign analytics.
+          </p>
+          <div class="skill-pills">
+            <span>SEO Fundamentals</span>
+            <span>Meta Ads Manager</span>
+            <span>Google Search Ads</span>
+            <span>Social Media Marketing</span>
+            <span>Content Strategy</span>
+            <span>GA4 &amp; Reporting</span>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="eyebrow">CAREER PROGRESSION</div>
+          <h2>From Telecom &amp; B2B Growth to Digital Marketing</h2>
+          <div class="stepper">
+            <div class="step">
+              <span class="step-badge">STAGE 01</span>
+              <h3>Telecom Sector</h3>
+              <strong>13+ Years</strong>
+              <p>Built long-term operational discipline in customer communication, vendor coordination, documentation, and problem-solving.</p>
+            </div>
+            <div class="step">
+              <span class="step-badge">STAGE 02</span>
+              <h3>Business Development Associate</h3>
+              <strong>3.9 years exp · Citrina Software Solutions Pvt. Ltd.</strong>
+              <p>Hands-on B2B lead generation, client discovery calls, CRM pipeline follow-ups, and relationship management.</p>
+            </div>
+            <div class="step">
+              <span class="step-badge">STAGE 03</span>
+              <h3>Digital Marketing Training & Internships</h3>
+              <strong>IIM SKILLS Training &amp; Internships</strong>
+              <p>120+ hours of training plus Social Media Marketing &amp; Management internships and hands-on paid ad campaigns.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="eyebrow">CORE CAPABILITIES</div>
+          <h2>Digital Marketing Execution Matrix</h2>
+          <div class="matrix">
+            <div class="matrix-item">
+              <h3><span>01</span> SEO Strategies</h3>
+              <p>Keyword research, search intent mapping, on-page optimization (titles, meta descriptions, headings), and basic site audits.</p>
+            </div>
+            <div class="matrix-item">
+              <h3><span>02</span> Meta Ads</h3>
+              <p>Facebook &amp; Instagram campaign setup, audience targeting, Canva ad creatives, CPL/CTR review, and budget adjustments.</p>
+            </div>
+            <div class="matrix-item">
+              <h3><span>03</span> Google Ads (Search)</h3>
+              <p>Search campaign structure, ad groups, keyword match types, responsive search ads, sitelinks, and budget planning.</p>
+            </div>
+            <div class="matrix-item">
+              <h3><span>04</span> Social Media Management</h3>
+              <p>Content calendars, organic posts, and page engagement across Facebook, Instagram, LinkedIn, and YouTube.</p>
+            </div>
+            <div class="matrix-item">
+              <h3><span>05</span> Content &amp; Ad Copy</h3>
+              <p>Headlines, primary ad text variations, calls to action, and value-focused B2B/B2C messaging.</p>
+            </div>
+            <div class="matrix-item">
+              <h3><span>06</span> Analytics &amp; Reporting</h3>
+              <p>Google Analytics (GA4) basics, Search Console checks, KPI tracking, and structured campaign reporting.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- TAB 2: PROJECTS & EVIDENCE -->
+      <div class="panel" id="tab-projects">
+        <section class="card">
+          <div class="proj-header">
+            <div class="proj-thumb"><img src="6.png" alt="Meta Ads project visual"></div>
+            <div class="proj-info">
+              <span class="tag">META ADS • INTERNSHIP CAMPAIGN</span>
+              <h3>Facebook &amp; Instagram Ad Campaign</h3>
+              <p>Set up, launched, and monitored a paid social lead campaign in Meta Ads Manager using Canva creatives and targeted audience sets.</p>
+              <div class="kpi-row">
+                <div><b>3,169</b><span>Reach</span></div>
+                <div><b>3,238</b><span>Impressions</span></div>
+                <div><b>18</b><span>Clicks</span></div>
+                <div><b>2</b><span>Leads</span></div>
+                <div><b>0.56%</b><span>CTR</span></div>
+                <div><b>₹211.86</b><span>CPL</span></div>
+              </div>
+              <div class="note">Campaign: DM - August Internship - Group1 - 9th Sep · Reporting: 01-09-2025 to 25-09-2025</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="proj-header">
+            <div class="proj-thumb"><img src="3.png" alt="Google Ads SEM project visual"></div>
+            <div class="proj-info">
+              <span class="tag">GOOGLE ADS • SEARCH CAMPAIGN</span>
+              <h3>Men’s Health Supplements — Google Search Setup</h3>
+              <p>Planned and configured a practical Google Search campaign covering keyword selection, match types, responsive search ads, location targeting, and sitelink extensions.</p>
+              <ul class="bullets">
+                <li><strong>Target Cities:</strong> Bengaluru, Delhi, Hyderabad, Mumbai, and Pune</li>
+                <li><strong>Keywords:</strong> male health supplements, natural supplements for men, energy supplements for men, men’s performance supplements</li>
+                <li><strong>Deliverables:</strong> Search campaign setup, keyword research, RSA copy, sitelinks, and budget plan</li>
+              </ul>
+              <div class="note">Click any screenshot below to view full size.</div>
+            </div>
+          </div>
+
+          <div class="shot-grid">
+            <figure data-src="Screenshot (400).png" data-cap="Google Ads Campaign Screenshot 1"><img src="Screenshot (400).png" alt="Google Ads 1"><figcaption>Screenshot 1</figcaption></figure>
+            <figure data-src="Screenshot (401).png" data-cap="Google Ads Campaign Screenshot 2"><img src="Screenshot (401).png" alt="Google Ads 2"><figcaption>Screenshot 2</figcaption></figure>
+            <figure data-src="Screenshot (402).png" data-cap="Google Ads Campaign Screenshot 3"><img src="Screenshot (402).png" alt="Google Ads 3"><figcaption>Screenshot 3</figcaption></figure>
+            <figure data-src="Screenshot (403).png" data-cap="Google Ads Campaign Screenshot 4"><img src="Screenshot (403).png" alt="Google Ads 4"><figcaption>Screenshot 4</figcaption></figure>
+            <figure data-src="Screenshot (404).png" data-cap="Google Ads Campaign Screenshot 5"><img src="Screenshot (404).png" alt="Google Ads 5"><figcaption>Screenshot 5</figcaption></figure>
+            <figure data-src="Screenshot (405).png" data-cap="Google Ads Campaign Screenshot 6"><img src="Screenshot (405).png" alt="Google Ads 6"><figcaption>Screenshot 6</figcaption></figure>
+            <figure data-src="Screenshot (406).png" data-cap="Google Ads Campaign Screenshot 7"><img src="Screenshot (406).png" alt="Google Ads 7"><figcaption>Screenshot 7</figcaption></figure>
+            <figure data-src="Screenshot (407).png" data-cap="Google Ads Campaign Screenshot 8"><img src="Screenshot (407).png" alt="Google Ads 8"><figcaption>Screenshot 8</figcaption></figure>
+            <figure data-src="Screenshot (408).png" data-cap="Google Ads Campaign Screenshot 9"><img src="Screenshot (408).png" alt="Google Ads 9"><figcaption>Screenshot 9</figcaption></figure>
+            <figure data-src="Screenshot (409).png" data-cap="Google Ads Campaign Screenshot 10"><img src="Screenshot (409).png" alt="Google Ads 10"><figcaption>Screenshot 10</figcaption></figure>
+            <figure data-src="Screenshot (410).png" data-cap="Google Ads Campaign Screenshot 11"><img src="Screenshot (410).png" alt="Google Ads 11"><figcaption>Screenshot 11</figcaption></figure>
+            <figure data-src="Screenshot (411).png" data-cap="Google Ads Campaign Screenshot 12"><img src="Screenshot (411).png" alt="Google Ads 12"><figcaption>Screenshot 12</figcaption></figure>
+            <figure data-src="Screenshot (412).png" data-cap="Google Ads Campaign Screenshot 13"><img src="Screenshot (412).png" alt="Google Ads 13"><figcaption>Screenshot 13</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="proj-header">
+            <div class="proj-thumb"><img src="4.png" alt="Coca-Cola brand awareness project visual"></div>
+            <div class="proj-info">
+              <span class="tag">BRAND AWARENESS • PRACTICE BRIEF</span>
+              <h3>Coca-Cola — “Open Happiness” Concept</h3>
+              <p>Strategic campaign concept designed to build brand visibility and engagement among urban youth aged 16–30 through storytelling.</p>
+              <ul class="bullets">
+                <li><strong>Duration &amp; Budget:</strong> 30 days · ₹50,000 illustrative budget</li>
+                <li><strong>Target Reach &amp; Impressions:</strong> 1,000,000+ reach · 2,000,000+ impressions goal</li>
+                <li><strong>Target KPIs:</strong> 5%+ engagement rate · 2%+ CTR goal (illustrative targets)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- TAB 3: CREATIVE & CERTIFICATION -->
+      <div class="panel" id="tab-creative">
+        <div class="cert-box">
+          <div>
+            <div class="eyebrow" style="color:#6ee7b7;">CERTIFICATION &amp; INTERNSHIP CREDENTIALS</div>
+            <h2 style="margin-bottom:4px;">Certified Digital Marketing Expert</h2>
+            <p><strong>IIM SKILLS, Delhi</strong> — Completed 120+ hours of intensive training across SEO, Social Media Marketing, Google Ads, Content Strategy, and Analytics, plus Social Media Marketing &amp; Management internship practice.</p>
+            <div class="cert-meta">
+              <div>Certificate ID<b>E80EABFB9E</b></div>
+              <div>Date of Issue<b>July 22, 2025</b></div>
+            </div>
+          </div>
+          <div class="cert-stamp">IIM<small>SKILLS</small></div>
+        </div>
+
+        <section class="card">
+          <div class="eyebrow">CREATIVE &amp; PORTFOLIO GALLERY</div>
+          <h2>Ad Visuals, Copy &amp; Internship Highlights</h2>
+          <p class="lead">Click any card to enlarge.</p>
+          <div class="creative-grid">
+            <figure data-src="8.png" data-cap="Ad Graphics"><img src="8.png" alt="Ad graphics"><figcaption>Ad Graphics</figcaption></figure>
+            <figure data-src="9.png" data-cap="Ad Copy"><img src="9.png" alt="Ad copy"><figcaption>Ad Copy</figcaption></figure>
+            <figure data-src="10.png" data-cap="Organic Content"><img src="10.png" alt="Organic content"><figcaption>Organic Content</figcaption></figure>
+            <figure data-src="7.png" data-cap="Campaign Results"><img src="7.png" alt="Campaign results"><figcaption>Campaign Results</figcaption></figure>
+            <figure data-src="5.png" data-cap="Internship Work"><img src="5.png" alt="Internship work"><figcaption>Internship Work</figcaption></figure>
+            <figure data-src="2.png" data-cap="My Journey"><img src="2.png" alt="My journey"><figcaption>My Journey</figcaption></figure>
+          </div>
+        </section>
+      </div>
+
+      <!-- TAB 4: CONTACT -->
+      <div class="panel" id="tab-contact">
+        <section class="card">
+          <div class="eyebrow">GET IN TOUCH</div>
+          <h2>Open to Digital Marketing & Performance Marketing Opportunities</h2>
+          <p class="lead">
+            Available for Digital Marketing Executive, SEO/Social Media, Performance Marketing and Digital Marketing roles, and B2B growth roles where I can combine <strong>17+ years</strong> of overall professional discipline and <strong>3.9 years exp</strong> in Business Development with hands-on digital execution.
+          </p>
+          <div class="contact-cards">
+            <a class="c-box" href="mailto:kamalakarpodishetti6@gmail.com">
+              <small>Email Address</small>
+              <b>kamalakarpodishetti6@gmail.com</b>
+            </a>
+            <a class="c-box" href="tel:+918555069223">
+              <small>Phone / WhatsApp</small>
+              <b>+918555069223</b>
+            </a>
+            <div class="c-box">
+              <small>Location</small>
+              <b>Secunderabad / Hyderabad, Telangana, India</b>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- LIGHTBOX MODAL FOR SCREENSHOTS & CREATIVES -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <img id="lb-img" src="" alt="Preview">
+      <div id="lb-cap" style="font-size:0.9rem;color:#e2e8f0;margin-bottom:8px;"></div>
+      <button class="lightbox-close" id="lb-close">Close Preview</button>
+    </div>
+  </div>
+
+  <script>
+    // Tab switching
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.panel');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    // Lightbox preview for screenshots and creative work
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbCap = document.getElementById('lb-cap');
+    document.querySelectorAll('figure[data-src]').forEach(fig => {
+      fig.addEventListener('click', () => {
+        lbImg.src = fig.dataset.src;
+        lbCap.textContent = fig.dataset.cap || '';
+        lb.classList.add('open');
+      });
+    });
+    document.getElementById('lb-close').addEventListener('click', () => lb.classList.remove('open'));
+    lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+  </script>
+
+</body>
+</html>
