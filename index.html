@@ -644,4 +644,43 @@
     </main>
   </div>
 
-  <!-- LIGHTBOX
+  <!-- LIGHTBOX MODAL FOR SCREENSHOTS & CREATIVES -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <img id="lb-img" src="" alt="Preview">
+      <div id="lb-cap" style="font-size:0.9rem;color:#e2e8f0;margin-bottom:8px;"></div>
+      <button class="lightbox-close" id="lb-close">Close Preview</button>
+    </div>
+  </div>
+
+  <script>
+    // Tab switching
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.panel');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    // Lightbox preview for screenshots and creative work
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbCap = document.getElementById('lb-cap');
+    document.querySelectorAll('figure[data-src]').forEach(fig => {
+      fig.addEventListener('click', () => {
+        lbImg.src = fig.dataset.src;
+        lbCap.textContent = fig.dataset.cap || '';
+        lb.classList.add('open');
+      });
+    });
+    document.getElementById('lb-close').addEventListener('click', () => lb.classList.remove('open'));
+    lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+  </script>
+
+</body>
+</html>
