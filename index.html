@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kamalakarchary P — Entry-level Digital Marketing Professional with 17+ years of overall professional experience including 13+ years in Telecom, 3.9 years exp in Business Development, and 2025 Digital Marketing training & internships.">
+  <meta name="description" content="Kamalakarchary P — Digital Marketing Practitioner with 17+ years of overall professional experience including 13+ years in Telecom, 3.9 years exp in Business Development, and 2025 Digital Marketing training & internships.">
   <title>Kamalakarchary P | Digital Marketing Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,20 +57,39 @@
     }
     .avatar-box {
       position: relative;
+      display: block;
+      width: 100%;
+      height: 300px;
       border-radius: 18px;
       overflow: hidden;
       margin-bottom: 18px;
       background: #1f2937;
+      isolation: isolate;
     }
     .avatar-box img {
-      width: 100%;
-      height: auto;
-      max-height: 440px;
-      object-fit: contain;
-      object-position: center top;
+      position: absolute;
       display: block;
+      top: 0;
+      left: 0;
+      width: 100% !important;
+      max-width: none !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: center 18% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: 0;
+    }
+    .avatar-box::after {
+      content: "";
+      position: absolute;
+      inset: 55% 0 0;
+      background: linear-gradient(transparent, rgba(17, 24, 39, 0.20));
+      pointer-events: none;
+      z-index: 1;
     }
     .status-pill {
+      z-index: 2;
       position: absolute;
       bottom: 12px;
       left: 12px;
@@ -391,50 +410,11 @@
     @media (max-width: 960px) {
       .shell { grid-template-columns: 1fr; }
       .rail { position: static; }
+      .avatar-box { height: min(340px, 92vw); }
       .stepper, .matrix, .proj-header, .creative-grid, .contact-cards { grid-template-columns: 1fr; }
       .kpi-row { grid-template-columns: repeat(3, 1fr); }
     }
-  </style>//* Profile photo correction */
-.avatar-box {
-    position: relative !important;
-    width: 100% !important;
-    height: 390px !important;
-    overflow: hidden !important;
-    border-radius: 20px !important;
-}
-
-.avatar-box img {
-    display: block !important;
-    position: absolute !important;
-    top: 0 !important;
-    left: 0 !important;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100% !important;
-    object-fit: cover !important;
-    object-position: center 20% !important;
-    margin: 0 !important;
-}* Profile photo correction */
-.avatar-box {
-    position: relative !important;
-    width: 100% !important;
-    height: 390px !important;
-    overflow: hidden !important;
-    border-radius: 20px !important;
-}
-
-.avatar-box img {
-    display: block !important;
-    position: absolute !important;
-    top: 0 !important;
-    left: 0 !important;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100% !important;
-    object-fit: cover !important;
-    object-position: center 20% !important;
-    margin: 0 !important;
-}
+  </style>
 </head>
 <body>
 
@@ -442,12 +422,12 @@
     <!-- FIXED LEFT PROFILE SIDEBAR -->
     <aside class="rail">
       <div class="avatar-box">
-        <img src="profile.png" alt="Kamalakarchary P professional portrait">
-        <div class="status-pill"><span class="dot"></span> Open to Entry-Level DM Roles</div>
+        <img src="profile.png?v=3" alt="Kamalakarchary P professional portrait" width="600" height="638" fetchpriority="high">
+        <div class="status-pill"><span class="dot"></span> Open to Digital Marketing Roles</div>
       </div>
 
       <h1>Kamalakarchary P</h1>
-      <p class="subtitle">Entry-Level Digital Marketing Practitioner • IIM SKILLS Certified (2025)</p>
+      <p class="subtitle">Digital Marketing Practitioner • IIM SKILLS Certified (2025)</p>
 
       <div class="rail-stats">
         <div><b>17+</b><span>Overall Exp.</span></div>
@@ -488,7 +468,7 @@
           <div class="eyebrow">EXECUTIVE SUMMARY</div>
           <h2>Transforming brands through disciplined digital execution.</h2>
           <p class="lead">
-            I’m <strong>Kamalakarchary P</strong>, a certified Digital Marketing fresher/junior practitioner (IIM SKILLS, 2025) bringing <strong>17+ years</strong> of overall professional discipline—including 13+ years in Telecom and <strong>3.9 years exp</strong> as a Business Development Associate at Citrina Software Solutions Pvt. Ltd.—now focused on SEO, Meta Ads, Google Ads, social media, and campaign analytics.
+            I’m <strong>Kamalakarchary P</strong>, a Digital Marketing practitioner trained by IIM SKILLS (2025) bringing <strong>17+ years</strong> of overall professional discipline—including 13+ years in Telecom and <strong>3.9 years exp</strong> as a Business Development Associate at Citrina Software Solutions Pvt. Ltd.—now focused on SEO, Meta Ads, Google Ads, social media, and campaign analytics.
           </p>
           <div class="skill-pills">
             <span>SEO Fundamentals</span>
@@ -518,7 +498,7 @@
             </div>
             <div class="step">
               <span class="step-badge">STAGE 03</span>
-              <h3>Digital Marketing (Fresher / 2025)</h3>
+              <h3>Digital Marketing Training & Internships</h3>
               <strong>IIM SKILLS Training &amp; Internships</strong>
               <p>120+ hours of training plus Social Media Marketing &amp; Management internships and hands-on paid ad campaigns.</p>
             </div>
@@ -663,9 +643,9 @@
       <div class="panel" id="tab-contact">
         <section class="card">
           <div class="eyebrow">GET IN TOUCH</div>
-          <h2>Open to Entry-Level Digital Marketing Opportunities</h2>
+          <h2>Open to Digital Marketing & Performance Marketing Opportunities</h2>
           <p class="lead">
-            Available for Digital Marketing Executive, SEO/Social Media, Performance Marketing trainee/associate, and B2B growth roles where I can combine <strong>17+ years</strong> of overall professional discipline and <strong>3.9 years exp</strong> in Business Development with hands-on digital execution.
+            Available for Digital Marketing Executive, SEO/Social Media, Performance Marketing and Digital Marketing roles, and B2B growth roles where I can combine <strong>17+ years</strong> of overall professional discipline and <strong>3.9 years exp</strong> in Business Development with hands-on digital execution.
           </p>
           <div class="contact-cards">
             <a class="c-box" href="mailto:kamalakarpodishetti6@gmail.com">
