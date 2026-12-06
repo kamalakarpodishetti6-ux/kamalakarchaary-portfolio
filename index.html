@@ -133,3 +133,391 @@
     }
     .section h2 {
       font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800;
+      letter-spacing: -0.02em; margin-bottom: 14px; color: var(--text-dark);
+    }
+    .section h2 em { font-style: normal; color: var(--primary-dark); }
+    .section-sub { color: var(--text-muted-dark); max-width: 720px; margin-bottom: 36px; }
+
+    /* Grids & Cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .card {
+      background: #ffffff; border: 1px solid var(--border-light);
+      border-radius: var(--radius); padding: 24px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    .card-num {
+      display: inline-block; font-size: 0.78rem; font-weight: 800;
+      color: var(--primary-dark); background: #e0f2fe;
+      padding: 4px 10px; border-radius: 8px; margin-bottom: 12px;
+    }
+    .card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 8px; color: var(--text-dark); }
+    .card strong.role-meta { display: block; font-size: 0.86rem; color: var(--primary-dark); margin-bottom: 10px; }
+    .card p { font-size: 0.93rem; color: var(--text-muted-dark); }
+
+    /* Projects */
+    .project-card {
+      background: #ffffff; border: 1px solid var(--border-light);
+      border-radius: 20px; overflow: hidden; margin-bottom: 28px;
+      display: grid; grid-template-columns: 0.95fr 1.25fr;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+    }
+    .project-media { background: #0f172a; display: flex; align-items: center; justify-content: center; padding: 18px; }
+    .project-media img { border-radius: 12px; max-height: 310px; width: 100%; object-fit: cover; }
+    .project-body { padding: 30px; }
+    .tag-pill {
+      display: inline-block; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.05em;
+      background: #e0f2fe; color: var(--primary-dark); padding: 5px 12px; border-radius: 999px; margin-bottom: 12px;
+    }
+    .project-body h3 { font-size: 1.35rem; margin-bottom: 10px; }
+    .project-body p { color: var(--text-muted-dark); margin-bottom: 16px; font-size: 0.95rem; }
+    .metrics-grid {
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px;
+      background: #f1f5f9; padding: 14px; border-radius: 12px; margin-bottom: 14px;
+    }
+    .metrics-grid div b { display: block; font-size: 1.05rem; color: var(--text-dark); }
+    .metrics-grid div span { font-size: 0.75rem; color: var(--text-muted-dark); }
+    .project-list { padding-left: 18px; color: var(--text-muted-dark); font-size: 0.92rem; margin-bottom: 12px; }
+    .project-list li { margin-bottom: 6px; }
+    .footnote { display: block; font-size: 0.8rem; color: #64748b; }
+
+    /* Screenshot Evidence Gallery */
+    .evidence-box {
+      background: #0f172a; color: #f8fafc; border-radius: 20px;
+      padding: 32px; margin: 32px 0;
+    }
+    .evidence-box .eyebrow { color: #38bdf8; }
+    .evidence-box h3 { font-size: 1.4rem; margin-bottom: 8px; }
+    .evidence-box p { color: #94a3b8; margin-bottom: 24px; font-size: 0.94rem; }
+    .evidence-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px;
+    }
+    .evidence-grid figure {
+      background: #1e293b; border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px; overflow: hidden;
+    }
+    .evidence-grid img { width: 100%; height: 155px; object-fit: cover; }
+    .evidence-grid figcaption { padding: 9px 12px; font-size: 0.78rem; color: #cbd5e1; }
+
+    /* Creative Gallery */
+    .creative-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .creative-card {
+      background: #ffffff; border: 1px solid var(--border-light);
+      border-radius: 16px; overflow: hidden;
+    }
+    .creative-card img { width: 100%; height: 200px; object-fit: cover; }
+    .creative-card figcaption { padding: 14px 18px; font-weight: 700; font-size: 0.95rem; }
+
+    /* Certification & Contact */
+    .cert-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff; border-radius: 20px; padding: 36px;
+      display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap;
+    }
+    .cert-banner .eyebrow { color: #38bdf8; }
+    .cert-banner h2 { color: #ffffff; margin-bottom: 8px; }
+    .cert-banner p { color: #cbd5e1; max-width: 650px; }
+    .cert-badges { display: flex; gap: 16px; margin-top: 18px; flex-wrap: wrap; }
+    .cert-badges span {
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14);
+      padding: 10px 16px; border-radius: 12px; font-size: 0.82rem; color: #94a3b8;
+    }
+    .cert-badges b { display: block; color: #ffffff; font-size: 0.98rem; margin-top: 2px; }
+    .iim-seal {
+      background: var(--primary); color: #0b1120; font-weight: 800;
+      padding: 24px 30px; border-radius: 18px; text-align: center; font-size: 1.6rem; line-height: 1.1;
+    }
+    .iim-seal small { display: block; font-size: 0.85rem; letter-spacing: 0.14em; margin-top: 4px; }
+
+    .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px; }
+    .contact-item {
+      background: #ffffff; border: 1px solid var(--border-light);
+      border-radius: 16px; padding: 22px;
+    }
+    .contact-item span { display: block; font-size: 0.8rem; font-weight: 700; color: var(--primary-dark); text-transform: uppercase; margin-bottom: 6px; }
+    .contact-item b { font-size: 1rem; color: var(--text-dark); word-break: break-word; }
+
+    footer {
+      background: #0b1120; color: #94a3b8; padding: 32px 24px; font-size: 0.88rem;
+    }
+    .footer-inner {
+      max-width: 1180px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    .footer-inner strong { color: #ffffff; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .project-card, .grid-3, .creative-grid, .contact-grid { grid-template-columns: 1fr; }
+      .metrics-grid { grid-template-columns: repeat(3, 1fr); }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home">Kamalakarchary<span>.P</span></a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#creative">Creative Work</a>
+        <a href="#certification">Certification</a>
+        <a class="nav-btn" href="#contact">Let's Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-wrap" id="home">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="pill-badge">ENTRY-LEVEL DIGITAL MARKETING • 17+ YRS OVERALL EXPERIENCE</div>
+        <h1>Transforming brands through <em>disciplined digital execution.</em></h1>
+        <p class="hero-lead">
+          I'm <strong>Kamalakarchary P</strong>, a certified Digital Marketing fresher/junior practitioner (IIM SKILLS, 2025) bringing <strong>17+ years</strong> of overall professional experience—including 13+ years in Telecom and <strong>3.9 years exp</strong> as a Business Development Associate at Citrina Software Solutions Pvt. Ltd.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore Practical Work →</a>
+          <a class="btn btn-outline" href="mailto:kamalakarpodishetti6@gmail.com">Email Me</a>
+        </div>
+        <div class="kpi-strip">
+          <div class="kpi-box">
+            <b>17+</b>
+            <span>Years overall experience</span>
+          </div>
+          <div class="kpi-box">
+            <b>3.9 yrs exp</b>
+            <span>Business Development</span>
+          </div>
+          <div class="kpi-box">
+            <b>2025</b>
+            <span>IIM SKILLS Cert. &amp; Internships</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="profile-panel">
+        <img src="profile.png" alt="Kamalakarchary P professional portrait">
+        <div class="cert-tag">
+          <div>
+            <strong>Certified Digital Marketing Expert</strong>
+            <span style="font-size:0.8rem;color:#94a3b8;">Entry-Level / Fresher Execution</span>
+          </div>
+          <small>IIM SKILLS • 2025</small>
+        </div>
+        <div class="chip-wrap">
+          <span class="chip">SEO</span>
+          <span class="chip">Meta Ads</span>
+          <span class="chip">Google Ads</span>
+          <span class="chip">Social Media</span>
+          <span class="chip">Content Strategy</span>
+          <span class="chip">Analytics</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <section id="about" class="section">
+    <div class="eyebrow">01 — ABOUT &amp; CAREER PROGRESSION</div>
+    <h2>A career built on <em>experience</em> and a fresh focus on digital.</h2>
+    <p class="section-sub">
+      After 13+ years in the Telecom sector and <strong>3.9 years exp</strong> as a Business Development Associate at Citrina Software Solutions Pvt. Ltd., I completed 120+ hours of intensive Digital Marketing training and internships at IIM SKILLS, Delhi in 2025—combining strong client communication with hands-on campaign execution.
+    </p>
+    <div class="grid-3">
+      <article class="card">
+        <span class="card-num">STAGE 01</span>
+        <h3>Telecom Sector</h3>
+        <strong class="role-meta">13+ Years</strong>
+        <p>Built extensive professional discipline in telecom operations, customer communication, vendor coordination, documentation, and structured problem-solving.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">STAGE 02</span>
+        <h3>Business Development Associate</h3>
+        <strong class="role-meta">3.9 years exp · Citrina Software Solutions Pvt. Ltd.</strong>
+        <p>Developed practical B2B experience in lead generation, client communication, CRM pipeline follow-ups, and aligning outreach with customer requirements.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">STAGE 03</span>
+        <h3>Digital Marketing (Fresher / Entry-Level)</h3>
+        <strong class="role-meta">2025 · IIM SKILLS Training &amp; Internships</strong>
+        <p>Completed 120+ hours of training plus a Social Media Marketing internship, Social Media Management internship, and hands-on Meta &amp; Google Ads projects.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="section-alt">
+    <section id="skills" class="section">
+      <div class="eyebrow">02 — CORE EXPERTISE</div>
+      <h2>Digital marketing skills connecting <em>strategy to execution.</em></h2>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-num">01</span>
+          <h3>SEO Strategies</h3>
+          <p>Keyword research, search intent mapping, on-page optimization, and technical SEO fundamentals.</p>
+        </article>
+        <article class="card">
+          <span class="card-num">02</span>
+          <h3>Meta Ads</h3>
+          <p>Facebook and Instagram campaign setup, audience targeting, Canva creative testing, and CPL/CTR monitoring.</p>
+        </article>
+        <article class="card">
+          <span class="card-num">03</span>
+          <h3>Google Ads</h3>
+          <p>Search campaign planning, keyword research, match types, ad groups, responsive search ads, and sitelink assets.</p>
+        </article>
+        <article class="card">
+          <span class="card-num">04</span>
+          <h3>Social Media</h3>
+          <p>Organic content planning, scheduling, and page management across Facebook, Instagram, LinkedIn, and YouTube.</p>
+        </article>
+        <article class="card">
+          <span class="card-num">05</span>
+          <h3>Content Strategy</h3>
+          <p>Ad copywriting, campaign headlines, value-driven messaging, and structured content calendars.</p>
+        </article>
+        <article class="card">
+          <span class="card-num">06</span>
+          <h3>Analytics &amp; Reporting</h3>
+          <p>GA4 fundamentals, Search Console checks, KPI tracking, and clear campaign performance reporting.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <section id="projects" class="section">
+    <div class="eyebrow">03 — PROJECTS &amp; INTERNSHIP WORK</div>
+    <h2>Selected campaign work &amp; <em>practical evidence.</em></h2>
+
+    <article class="project-card">
+      <div class="project-media"><img src="6.png" alt="Meta Ads project visual"></div>
+      <div class="project-body">
+        <span class="tag-pill">META ADS • HANDS-ON INTERNSHIP</span>
+        <h3>Facebook &amp; Instagram Ad Campaign</h3>
+        <p>Created and monitored paid social campaigns in Meta Ads Manager, designed creatives in Canva, and tracked delivery and lead efficiency.</p>
+        <div class="metrics-grid">
+          <div><b>3,169</b><span>Reach</span></div>
+          <div><b>3,238</b><span>Impressions</span></div>
+          <div><b>18</b><span>Clicks</span></div>
+          <div><b>2</b><span>Leads</span></div>
+          <div><b>0.56%</b><span>CTR</span></div>
+          <div><b>₹211.86</b><span>CPL</span></div>
+        </div>
+        <span class="footnote">Campaign: DM - August Internship - Group1 - 9th Sep · Reporting: 01-09-2025 to 25-09-2025</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-media"><img src="3.png" alt="Google Ads SEM project visual"></div>
+      <div class="project-body">
+        <span class="tag-pill">GOOGLE ADS • SEARCH CAMPAIGN</span>
+        <h3>Men’s Health Supplements — Google Ads</h3>
+        <p>Planned and configured a practical Google Search Ads campaign focused on search intent, keyword targeting, responsive search ads, location targeting, and ad assets.</p>
+        <ul class="project-list">
+          <li><strong>Locations:</strong> Bengaluru, Delhi, Hyderabad, Mumbai, and Pune</li>
+          <li><strong>Keywords:</strong> male health supplements, natural supplements for men, energy supplements for men, men’s performance supplements</li>
+          <li><strong>Execution:</strong> Search campaign setup, keyword match types, responsive search ads, sitelinks, and budget planning</li>
+        </ul>
+        <span class="footnote">Practical campaign project. Campaign setup and performance screenshots are shown in the evidence gallery below.</span>
+      </div>
+    </article>
+
+    <div class="evidence-box">
+      <div class="eyebrow">GOOGLE ADS CAMPAIGN EVIDENCE</div>
+      <h3>Men’s Health Supplements — Setup &amp; Execution Gallery</h3>
+      <p>13 screenshots documenting campaign structure, location targeting, keyword selection, ad copy, sitelink assets, and dashboard views.</p>
+      <div class="evidence-grid">
+        <figure><img src="Screenshot (400).png" alt="Google Ads campaign screenshot 1"><figcaption>Google Ads Screenshot 1</figcaption></figure>
+        <figure><img src="Screenshot (401).png" alt="Google Ads campaign screenshot 2"><figcaption>Google Ads Screenshot 2</figcaption></figure>
+        <figure><img src="Screenshot (402).png" alt="Google Ads campaign screenshot 3"><figcaption>Google Ads Screenshot 3</figcaption></figure>
+        <figure><img src="Screenshot (403).png" alt="Google Ads campaign screenshot 4"><figcaption>Google Ads Screenshot 4</figcaption></figure>
+        <figure><img src="Screenshot (404).png" alt="Google Ads campaign screenshot 5"><figcaption>Google Ads Screenshot 5</figcaption></figure>
+        <figure><img src="Screenshot (405).png" alt="Google Ads campaign screenshot 6"><figcaption>Google Ads Screenshot 6</figcaption></figure>
+        <figure><img src="Screenshot (406).png" alt="Google Ads campaign screenshot 7"><figcaption>Google Ads Screenshot 7</figcaption></figure>
+        <figure><img src="Screenshot (407).png" alt="Google Ads campaign screenshot 8"><figcaption>Google Ads Screenshot 8</figcaption></figure>
+        <figure><img src="Screenshot (408).png" alt="Google Ads campaign screenshot 9"><figcaption>Google Ads Screenshot 9</figcaption></figure>
+        <figure><img src="Screenshot (409).png" alt="Google Ads campaign screenshot 10"><figcaption>Google Ads Screenshot 10</figcaption></figure>
+        <figure><img src="Screenshot (410).png" alt="Google Ads campaign screenshot 11"><figcaption>Google Ads Screenshot 11</figcaption></figure>
+        <figure><img src="Screenshot (411).png" alt="Google Ads campaign screenshot 12"><figcaption>Google Ads Screenshot 12</figcaption></figure>
+        <figure><img src="Screenshot (412).png" alt="Google Ads campaign screenshot 13"><figcaption>Google Ads Screenshot 13</figcaption></figure>
+      </div>
+    </div>
+
+    <article class="project-card">
+      <div class="project-media"><img src="4.png" alt="Coca-Cola brand awareness project visual"></div>
+      <div class="project-body">
+        <span class="tag-pill">BRAND AWARENESS • MOCK STRATEGY</span>
+        <h3>Coca-Cola — “Open Happiness” Concept</h3>
+        <p>Academic/practice brand-awareness campaign concept focused on increasing visibility and engagement among urban youth aged 16–30 through storytelling.</p>
+        <ul class="project-list">
+          <li><strong>Duration &amp; Budget:</strong> 30 days · ₹50,000 illustrative budget</li>
+          <li><strong>Target Reach &amp; Impressions:</strong> 1,000,000+ reach · 2,000,000+ impressions goal</li>
+          <li><strong>Target Engagement:</strong> 5%+ engagement · 2%+ CTR goal</li>
+        </ul>
+        <span class="footnote">Strategic practice concept with illustrative target KPIs (not live client data).</span>
+      </div>
+    </article>
+  </section>
+
+  <div class="section-alt">
+    <section id="creative" class="section">
+      <div class="eyebrow">04 — CREATIVE WORK &amp; PORTFOLIO VISUALS</div>
+      <h2>Visuals, copy &amp; <em>organic content.</em></h2>
+      <div class="creative-grid">
+        <figure class="creative-card"><img src="8.png" alt="Ad graphics and copy"><figcaption>Ad Graphics</figcaption></figure>
+        <figure class="creative-card"><img src="9.png" alt="Ad copy example"><figcaption>Ad Copy</figcaption></figure>
+        <figure class="creative-card"><img src="10.png" alt="Organic social media post"><figcaption>Organic Content</figcaption></figure>
+        <figure class="creative-card"><img src="7.png" alt="Meta Ads results"><figcaption>Campaign Results</figcaption></figure>
+        <figure class="creative-card"><img src="5.png" alt="Internship experience"><figcaption>Internship Work</figcaption></figure>
+        <figure class="creative-card"><img src="2.png" alt="About and journey"><figcaption>My Journey</figcaption></figure>
+      </div>
+    </section>
+  </div>
+
+  <section id="certification" class="section">
+    <div class="cert-banner">
+      <div>
+        <div class="eyebrow">05 — CERTIFICATION &amp; INTERNSHIPS</div>
+        <h2>Certified Digital Marketing Expert</h2>
+        <p><strong>IIM SKILLS, Delhi</strong> — Completed 120+ hours of intensive training across SEO, Social Media Marketing, Google Ads, Content Strategy, and Analytics, alongside Social Media Marketing and Social Media Management internship practice.</p>
+        <div class="cert-badges">
+          <span>Certificate ID<b>E80EABFB9E</b></span>
+          <span>Date of Issue<b>July 22, 2025</b></span>
+        </div>
+      </div>
+      <div class="iim-seal">IIM<small>SKILLS</small></div>
+    </div>
+  </section>
+
+  <div class="section-alt">
+    <section id="contact" class="section">
+      <div class="eyebrow">06 — CONTACT</div>
+      <h2>Let's connect for <em>entry-level digital marketing</em> roles.</h2>
+      <p class="section-sub" style="margin-bottom:0;">
+        Open to Digital Marketing Executive, SEO/Social Media, Performance Marketing trainee/associate, and growth roles where I can combine 17+ years of professional discipline and 3.9 years exp in Business Development with practical digital execution.
+      </p>
+      <div class="contact-grid">
+        <a class="contact-item" href="mailto:kamalakarpodishetti6@gmail.com">
+          <span>Email</span>
+          <b>kamalakarpodishetti6@gmail.com</b>
+        </a>
+        <a class="contact-item" href="tel:+918555069223">
+          <span>Phone</span>
+          <b>+918555069223</b>
+        </a>
+        <div class="contact-item">
+          <span>Location</span>
+          <b>Secunderabad / Hyderabad, Telangana, India</b>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>Kamalakarchary P</strong> — Digital Marketing Portfolio</div>
+      <div>17+ Years Overall Experience · 13+ Telecom · 3.9 Years Exp Business Development · 2025 Digital Marketing Training</div>
+    </div>
+  </footer>
+
+</body>
+</html>
